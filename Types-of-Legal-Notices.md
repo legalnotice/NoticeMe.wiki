@@ -1,6 +1,6 @@
 The following is an un-researched and likely incomplete, partly incorrect and totally unresearched listing of some types of legal notices:
 
- ## Adoption Guardianship    
+## Adoption Guardianship    
 
  * Adoption of Plan    
  * Adoption Plan    
