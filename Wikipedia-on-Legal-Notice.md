@@ -1,6 +1,6 @@
 According to Wikipedia, at: http://en.wikipedia.org/wiki/Notice: 
 
-Notice is the legal concept in which a party is made aware of a legal process affecting their rights, obligations or duties. There are several types of notice: public notice (or legal notice), actual notice, constructive notice, and implied notice.
+> Notice is the legal concept in which a party is made aware of a legal process affecting their rights, obligations or duties. There are several types of notice: public notice (or legal notice), actual notice, constructive notice, and implied notice.
 
 > ## Service of process
 
