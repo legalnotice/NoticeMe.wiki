@@ -52,25 +52,17 @@ The following is an un-researched and likely incomplete, partly incorrect and to
 
  ## Legal Advertising Notices    
 
- * Legal Notice    
- * Legal Notices    
- * Legal Public Notices    
  * Legal/Public Notices    
  * Lien Sale    
  * Liquidation    
  * Liquidation Notice    
  * Lost and Found    
- * Lost Found    
  * Mechanic's Lien    
- * Meeting Notice    
- * Meeting Notices    
- * Minutes Meeting    
+ * Public Meeting Notice    
  * Minutes of Meeting    
- * misc    
  * Miscellaneous    
  * Mortgage Foreclosure    
  * Name Change    
- * Natural Resource    
  * Natural Resource Notice    
  * Notice Creditor    
  * Notice of Annexation/Consolidation    
@@ -78,14 +70,9 @@ The following is an un-researched and likely incomplete, partly incorrect and to
  * Notice of Hearing    
  * Notice of Hearing, Summons    
  * Notice of Sale    
- * Notice Sale    
- * Notice to Creditor    
  * Notice to Creditors    
  * Ordinances    
- * Other Legal Notices    
- * Other Notices    
- * Other Notices Ordinance    
- * Other Notices, Ordinance    
+ * Other Legal Notices       
  * Partnerships    
  * Planning Commission    
 
@@ -94,12 +81,9 @@ The following is an un-researched and likely incomplete, partly incorrect and to
  * Probate Action    
  * Public Comment    
  * Public Health Notice    
- * Public Health-Notice    
  * Public Hearing    
  * Public Improvements    
  * Public Interest    
- * Public Notice    
- * Public Utility    
  * Public Utility Notice    
  * Revenue Expenditure    
  * Revenue/Expenditure Notice    
@@ -115,6 +99,4 @@ The following is an un-researched and likely incomplete, partly incorrect and to
  * Trustee Sales    
  * Unclaimed Property    
  * Unclaimed/Abandoned Property    
- * Unclaimed/Abandoned Property    
- * Zoning    
  * Zoning Notice        
